@@ -1,0 +1,106 @@
+/* GENERAL STYLES */
+body {
+   font-family: 'Arial', sans-serif;
+   background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   text-align: center;
+   overflow: hidden;
+   margin: 0;
+}
+/* HEADLINE */
+.container h1 {
+   font-size: 2.5em;
+   margin-bottom: 30px;
+   color: #fff;
+   text-shadow: 2px 2px 5px #ff4e50;
+}
+/* BUTTONS */
+.buttons {
+   margin-bottom: 20px;
+}
+.heart-btn {
+   padding: 15px 30px;
+   font-size: 1.2em;
+   margin: 10px;
+   border: none;
+   border-radius: 50px;
+   cursor: pointer;
+   transition: all 0.3s ease;
+   position: relative;
+   box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.heart-btn:hover {
+   transform: scale(1.1);
+}
+#yesBtn {
+   background-color: #ff4e50;
+   color: white;
+}
+#noBtn {
+   background-color: #fff;
+   color: #ff4e50;
+}
+/* HIDDEN ELEMENTS */
+.hidden {
+   display: none;
+}
+/* GENERAL MESSAGE */
+#message {
+   margin-top: 20px;
+   font-size: 1.3em;
+   color: #fff;
+   text-shadow: 1px 1px 3px #ff4e50;
+}
+/* STAGE TEXT */
+#stageText {
+   margin-top: 20px;
+   font-size: 1.5em;
+   color: #fff;
+   text-shadow: 1px 1px 3px #ff4e50;
+   font-weight: bold;
+}
+/* FINAL IMAGE AND DATE TEXT */
+#finalMessage {
+   margin-top: 20px;
+}
+.valentine-pic {
+   width: 300px;
+   margin-top: 20px;
+   border-radius: 15px;
+   box-shadow: 0 0 20px #ff4e50;
+}
+#dateText {
+   margin-top: 15px;
+   font-size: 1.4em;
+   color: #fff;
+   text-shadow: 1px 1px 3px #ff4e50;
+   font-weight: bold;
+}
+/* CONFETTI CANVAS */
+#confetti {
+   position: absolute;
+   top: 0;
+   left: 0;
+   pointer-events: none;
+   width: 100%;
+   height: 100%;
+}
+/* RESPONSIVE STYLES */
+@media (max-width: 500px) {
+   .heart-btn {
+       padding: 10px 20px;
+       font-size: 1em;
+   }
+   .valentine-pic {
+       width: 200px;
+   }
+   .container h1 {
+       font-size: 2em;
+   }
+   #message, #stageText, #dateText {
+       font-size: 1.1em;
+   }
+}
